@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACosmicChasm's icon: looking down into a station room drawn in vector lines, its walls receding to a
+       glowing core in the depths, with a turn-and-thrust ship in the foreground firing in. The source of
+       AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the same
+       picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <radialGradient id="space" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#1a1048"/>
+      <stop offset="1" stop-color="#05061a"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#ffe066"/>
+      <stop offset="1" stop-color="#ff3a7a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5a9a" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ff5a9a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#space)"/>
+  <!-- the room in depth: the rim, two receding frames, the corners joining them -->
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 40 L100 100 M216 40 L156 100 M40 216 L100 156 M216 216 L156 156" stroke="#2ad8ff" stroke-width="5" stroke-opacity="0.75"/>
+    <rect x="40" y="40" width="176" height="176" rx="6" stroke="#2ad8ff" stroke-width="8"/>
+    <rect x="72" y="72" width="112" height="112" rx="4" stroke="#2a9aff" stroke-width="5"/>
+    <rect x="100" y="100" width="56" height="56" rx="3" stroke="#6a5aff" stroke-width="4"/>
+  </g>
+  <!-- the core glowing at the bottom of the chasm -->
+  <circle cx="128" cy="128" r="34" fill="url(#glow)"/>
+  <circle cx="128" cy="128" r="15" fill="url(#core)"/>
+  <!-- the ship: an arrowhead pointing in at the core, its shot on the way, flame behind -->
+  <path d="M170 128 H150" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="6 8"/>
+  <path d="M232 136 L212 128 L232 120" fill="none" stroke="#ff8a2a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M178 128 L214 108 L206 128 L214 148 Z" fill="#7aff6a" stroke="#0a2a10" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#3a3a8a" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
